@@ -168,6 +168,9 @@ The final output should be a ready-to-review email draft that employees can pers
 - **Accuracy:** Both versions followed the provided information and avoided making specific unauthorised promises. However, placeholders still required manual completion.
 - **Relevance:** v1.2 improved personalisation, empathy and acknowledgement of Black Friday-related delays.
 - **Usability:** Both outputs required manual editing. The v1.2 output still contained repetitive explanations and could be more concise.
-#Related Prompts
-Previous in chain: [P01](https://github.com/nhat0nam550102-code/01---Product-Inventory-Planning.git), [P02(https://github.com/nhatnam550102-code/P02-Sales-Demand-Analysis-Assistant.git), [P03](https://github.com/nhatnam550102-code/P03-Inventory-Stock-Allocation.git), [P05](https://github.com/nhatnam550102-code/P05---Pre-Shift-Briefing-Assistant.git), [P07](https://github.com/nhatnam550102-code/P07---Customer-handling-.git), [P08](https://github.com/nhatnam550102-code/P08---Customer-FAQ-Assistant.git), [P09](https://github.com/nhatnam550102-code/P09-customer-repsone-draft-assistan-.git)
+  
+# Related Prompts
+
+Previous in chain: [P01](https://github.com/nhat0nam550102-code/01---Product-Inventory-Planning.git),[P02](https://github.com/nhatnam550102-code/P02-Sales-Demand-Analysis-Assistant.git), [P03](https://github.com/nhatnam550102-code/P03-Inventory-Stock-Allocation.git), [P05](https://github.com/nhatnam550102-code/P05---Pre-Shift-Briefing-Assistant.git), [P07](https://github.com/nhatnam550102-code/P07---Customer-handling-.git), [P08](https://github.com/nhatnam550102-code/P08---Customer-FAQ-Assistant.git), [P09](https://github.com/nhatnam550102-code/P09-customer-repsone-draft-assistan-.git)
+
 Next in chain: [P10](https://github.com/nhatnam550102-code/P10-Complaint-summary-assistant-.git)
